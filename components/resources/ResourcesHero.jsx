@@ -271,7 +271,7 @@ export default function ResourcesHero() {
                                 ))
                             ) : (
                                 <div className="col-span-full py-12 text-center text-slate-500">
-                                    No resources found matching "{searchQuery}".
+                                    No resources found matching &quot;{searchQuery}&quot;.
                                 </div>
                             )}
                         </div>
